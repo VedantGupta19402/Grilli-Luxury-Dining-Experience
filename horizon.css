@@ -177,7 +177,7 @@ a:hover {
 .am2 {
     height: 200px;
     width: 250px;
-    background-color: #D8D6D2
+    background-color: #D8D6D2;
 }
 
 .text {
@@ -185,7 +185,7 @@ a:hover {
     flex-direction: column;
     gap: 8px;
     margin-top: 30px;
-    background-color: #D8D6D2;
+    background-color: #D8D6d2;
 
 }
 
@@ -202,7 +202,7 @@ a:hover {
 }
 
 .price {
-    color: #2C2C2C;
+    color: #2c1b12;
     font-weight: 600;
     margin: 10px;
     background-color: #D8D6D2;
@@ -222,7 +222,7 @@ a:hover {
     width: 90px;
     padding: 8px 16px;
     background-color:#008454;
-    color: white;
+    color:#FFFFFF;
     border: none;
     border-radius: 25px;
     cursor: pointer;
@@ -233,8 +233,35 @@ a:hover {
 .Item:hover {
     background-color: #34383B;
 }
-/* .section4{
+.section4{
     height: 100vh;
     width: 100vw;
+}
+.review{
+    height: 90vh;
+    width: 100vw;
+    background-color: skyblue;
+}
+.rrow{
+    display: flex;
+    height: 50vh;
+}
+.r1{
+    height: 45vh;
+    width: 30vw;
+    background-color: burlywood;
+    margin: 30px;
+    border-radius: 5%;
+}
+.middle{
+    height: 60%;
     background-color: aqua;
-} */
+}
+.name{
+    height: 15%;
+    background-color: pink;
+}
+.star{
+    height: 25%;
+    background-color: skyblue;
+}
