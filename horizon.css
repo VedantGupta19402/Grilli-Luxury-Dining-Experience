@@ -374,3 +374,38 @@ transition: 0.3s ease;
   font-size: 14px;
   font-weight: 500;
 }
+.copyright {
+  font-size: 13px;
+  color: rgba(0, 0, 0, 0.58);
+}
+@media (max-width: 1024px) {
+
+  .main {
+    flex-direction: column;
+    height: auto;
+    align-items: center;
+    gap: 15px;
+  }
+
+  .nav,
+  .nav1,
+  .nav3 {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .bottom {
+    height: auto;
+    padding: 20px;
+  }
+
+  .hero {
+    height: auto;
+    border-radius: 20px;
+  }
+
+  .about {
+    flex-direction: column;
+    height: auto;
+    text-align: center;
+  }}
