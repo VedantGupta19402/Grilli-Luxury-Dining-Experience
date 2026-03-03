@@ -1,5 +1,8 @@
 let cart=[]
 let item=document.querySelectorAll(".Item")
+let contact=document.querySelector(".fir")
+let form=document.querySelector(".formcon")
+let close=document.querySelector(".closeBtn")
 item.forEach((e)=>{
 e.addEventListener("click",()=>{
   let card=e.closest(".am2")
@@ -13,10 +16,11 @@ e.addEventListener("click",()=>{
     par:par,
   }
   console.log(obj)
- 
 })
 })
-
-
-
-
+contact.addEventListener("click",()=>{
+  form.style.display="flex"
+})
+close.addEventListener("click",()=>{
+  form.style.display="none"
+})

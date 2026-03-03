@@ -5,15 +5,47 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>IVORY ROAST</title>
-    <link rel="shortcut icon" href="fav.png" type="image/x-icon">
+      <link rel="shortcut icon" href="asset/fav.png" type="image/x-icon">
     <link rel="stylesheet" href="horizon.css">
 </head>
 
 <body>
+     <div class="formcon">
+        <form id="contactForm">
+<span class="closeBtn"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-x-icon lucide-circle-x"><circle cx="12" cy="12" r="10"/><path d="m15 9-6 6"/><path d="m9 9 6 6"/></svg></span>
+            <h3>NAME</h3>
+            <input type="text" id="name" placeholder="First Last">
+            <small class="error" id="nameError"></small>
+
+            <h3>EMAIL ADDRESS</h3>
+            <input type="email" id="email" placeholder="example@gmail.com">
+            <small class="error" id="emailError"></small>
+
+            <p>WHAT IS YOUR QUERY REGARDING?</p>
+            <select id="query">
+                <option value="">-- Select an Option --</option>
+                <option value="General Inquiry">General Inquiry</option>
+                <option value="Order Issue">Order Issue</option>
+                <option value="Suggestions">Suggestions</option>
+                <option value="Wholesale Inquiry">Wholesale Inquiry</option>
+                <option value="Something Else">Something Else</option>
+            </select>
+            <small class="error" id="queryError"></small>
+
+            <p>MESSAGE</p>
+            <textarea id="message" placeholder="Type your message here"></textarea>
+            <small class="error" id="messageError"></small>
+            <br>
+            <button type="submit">SEND MESSAGE</button>
+
+        </form>
+        <p id="successMsg"></p>
+    </div>
+
     <header>
         <div class="main">
             <div class="nav">
-                <img src="ivory.png" alt="HORIZON" class="horizon">
+                <img src="asset/ivory.png" alt="HORIZON" class="horizon">
             </div>
             <div class="nav1">
                 <a href="#">HOME</a>
@@ -39,11 +71,9 @@
             </div>
         </div>
         </div>
-
         <div class="bottom">
-
             <div class="hero">
-                <img src="ivory roast.png" class="image" alt="loading">
+                <img src="asset/ivory roast.png" class="image" alt="loading">
             </div>
         </div>
     </header>
@@ -56,7 +86,7 @@
             </div>
             <div class="about">
                 <div class="about1">
-                    <img src="about.jpeg" class="aimg" srcset="">
+                    <img src="asset/about.jpeg" class="aimg" srcset="">
                 </div>
                 <div class="about2">
                     <p class="p1">Ivory Roast was established with a commitment to quality, consistency, and thoughtful
@@ -66,7 +96,6 @@
                         combining attention to detail with genuine hospitality, we strive to deliver an experience that
                         reflects professionalism, authenticity, and lasting value for every guest who walks through our
                         doors.</p>
-
                 </div>
             </div>
 
@@ -96,8 +125,6 @@
 
                             </div>
                         </div>
-
-
                     </div>
                     <div class="americano">
                         <div class="am1">
@@ -116,8 +143,6 @@
 
                             </div>
                         </div>
-
-
                     </div>
                     <div class="americano">
                         <div class="am1">
@@ -133,16 +158,12 @@
                                     <h3 class="price">₹ 3000</h3>
                                     <button class="Item">Add Item</button>
                                 </div>
-
                             </div>
                         </div>
 
 
                     </div>
                 </div>
-
-
-
             </div>
             <div class="menu">
                 <div class="row">
@@ -282,107 +303,78 @@
 
     <div class="section4">
         <div class="review">
-               <div class="head4">
+            <div class="head4">
                 <h1>Loved By Our Customers</h1>
             </div>
             <div class="rrow">
                 <div class="r1">
                     <div class="middle">
-                     “Ivory Roast has the most comforting vibe in the city. The espresso is rich, smooth, and perfectly balanced. It's now my go-to place for meetings and solo coffee time.”
+                        “Ivory Roast has the most comforting vibe in the city. The espresso is rich, smooth, and
+                        perfectly balanced. It's now my go-to place for meetings and solo coffee time.”
                     </div>
                     <div class="name">James</div>
                     <div class="star"><span class="stars">★★★★★</span>
-</div>
+                    </div>
                 </div>
                 <div class="r1">
-                     <div class="middle">
-                         “The ambiance is so calming and aesthetic. The creamy latte art is beautiful, and the staff is incredibly welcoming. You can really feel the quality in every cup.”
-                     </div>
+                    <div class="middle">
+                        “The ambiance is so calming and aesthetic. The creamy latte art is beautiful, and the staff is
+                        incredibly welcoming. You can really feel the quality in every cup.”
+                    </div>
                     <div class="name">Wiliam</div>
                     <div class="star"><span class="stars">★★★★★</span>
-</div>
+                    </div>
                 </div>
                 <div class="r1">
-                     <div class="middle">
-                        “I wasn't expecting to be this impressed. The cold brew is strong yet smooth, and the desserts pair perfectly with the coffee. Definitely a hidden gem.”
-                     </div>
+                    <div class="middle">
+                        “I wasn't expecting to be this impressed. The cold brew is strong yet smooth, and the desserts
+                        pair perfectly with the coffee. Definitely a hidden gem.”
+                    </div>
                     <div class="name">Ben</div>
                     <div class="star">
-<span class="stars">★★★★★</span>
+                        <span class="stars">★★★★★</span>
                     </div>
                 </div>
             </div>
 
         </div>
     </div>
-  <footer class="section5">
-  <div class="fm">
-    <div class="footer-column">
-      <h3 class="f11">About Us</h3>
-      <a href="#" class="foot">Our heritage</a>
-      <a href="#" class="foot">Coffeehouse</a>
-      <a href="#" class="foot">Our company</a>
-    </div>
+    <footer class="section5">
+        <div class="fm">
+            <div class="footer-column">
+                <h3 class="f11">About Us</h3>
+                <a href="#" class="foot">Our heritage</a>
+                <a href="#" class="foot">Coffeehouse</a>
+                <a href="#" class="foot">Our company</a>
+            </div>
 
-    <div class="footer-column">
-      <h3 class="f11">Careers</h3>
-      <a href="#" class="foot">Culture and Values</a>
-      <a href="#" class="foot">Inclusion and Diversity</a>
-      <a href="#" class="foot">College Achievement</a>
-      <a href="#" class="foot">Alumni Community</a>
-    </div>
-    <div class="footer-column">
-      <h3 class="f11">Social Impact</h3>
-      <a href="#" class="foot">People</a>
-      <a href="#" class="foot">Planet</a>
-      <a href="#" class="foot">Sustainability</a>
-    </div>
-  </div>
-  <div class="footer-bottom-container">
-    <hr class="footer-hr">
-    <div class="legal-links">
-      <a href="#">Privacy Notice</a>
-      <a href="#">Terms of Use</a>
-      <a href="#">Cookie Preferences</a>
-    </div>
-    <p class="copyright">© 2026 Ivory Roast Company. All rights reserved.</p>
-  </div>
-</footer>
-<form id="contactForm">
+            <div class="footer-column">
+                <h3 class="f11">Careers</h3>
+                <a href="#" class="foot">Culture and Values</a>
+                <a href="#" class="foot">Inclusion and Diversity</a>
+                <a href="#" class="foot">College Achievement</a>
+                <a href="#" class="foot">Alumni Community</a>
+            </div>
+            <div class="footer-column">
+                <h3 class="f11">Social Impact</h3>
+                <a href="#" class="foot">People</a>
+                <a href="#" class="foot">Planet</a>
+                <a href="#" class="foot">Sustainability</a>
+            </div>
+        </div>
+        <div class="footer-bottom-container">
+            <hr class="footer-hr">
+            <div class="legal-links">
+                <a href="#">Privacy Notice</a>
+                <a href="#">Terms of Use</a>
+                <a href="#">Cookie Preferences</a>
+            </div>
+            <p class="copyright">© 2026 Ivory Roast Company. All rights reserved.</p>
+        </div>
+    </footer>
+   
 
-  <input type="text" id="name" placeholder="Your Name">
-  <small class="error" id="nameError"></small>
 
-  <input type="email" id="email" placeholder="Your Email">
-  <small class="error" id="emailError"></small>
-
-  <input type="text" id="phone" placeholder="Phone Number">
-  <small class="error" id="phoneError"></small>
-
-  <div>
-    <label>
-      <input type="radio" name="type" value="Order"> Order
-    </label>
-    <label>
-      <input type="radio" name="type" value="Feedback"> Feedback
-    </label>
-  </div>
-  <small class="error" id="radioError"></small>
-
-  <textarea id="message" placeholder="Your Message"></textarea>
-  <small class="error" id="msgError"></small>
-
-  <label>
-    <input type="checkbox" id="agree">
-    I agree to terms
-  </label>
-  <small class="error" id="checkError"></small>
-
-  <button type="submit">Submit</button>
-
-</form>
-
-<p id="successMsg"></p>
     <script src="Ivory.js"></script>
 </body>
 
