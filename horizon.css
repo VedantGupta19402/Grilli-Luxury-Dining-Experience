@@ -5,16 +5,13 @@
     color: #9E8C74;
     background-color: #D3D0CC;
 }
-
-.body {
-    overflow: hidden;
+body::-webkit-scrollbar {
+  display: none;
 }
 
 h1 {
     color: #2E221B;
-
 }
-
 .main {
     width: 100vw;
     display: flex;
@@ -470,3 +467,32 @@ transition: 0.3s ease;
     width: 100%;
     height: auto;
   }
+   .text {
+    align-items: center;
+    margin-top: 10px;
+  }
+
+  .Item {
+    width: 100%;
+    margin: 10px 0;
+  }
+
+  .rrow {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .r1 {
+    width: 90%;
+  }
+
+  .fm {
+    align-items: center;
+    text-align: center;
+  }
+
+  .legal-links {
+    flex-direction: column;
+    align-items: center;
+  }
+}

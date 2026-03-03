@@ -348,6 +348,41 @@
     <p class="copyright">© 2026 Ivory Roast Company. All rights reserved.</p>
   </div>
 </footer>
+<form id="contactForm">
+
+  <input type="text" id="name" placeholder="Your Name">
+  <small class="error" id="nameError"></small>
+
+  <input type="email" id="email" placeholder="Your Email">
+  <small class="error" id="emailError"></small>
+
+  <input type="text" id="phone" placeholder="Phone Number">
+  <small class="error" id="phoneError"></small>
+
+  <div>
+    <label>
+      <input type="radio" name="type" value="Order"> Order
+    </label>
+    <label>
+      <input type="radio" name="type" value="Feedback"> Feedback
+    </label>
+  </div>
+  <small class="error" id="radioError"></small>
+
+  <textarea id="message" placeholder="Your Message"></textarea>
+  <small class="error" id="msgError"></small>
+
+  <label>
+    <input type="checkbox" id="agree">
+    I agree to terms
+  </label>
+  <small class="error" id="checkError"></small>
+
+  <button type="submit">Submit</button>
+
+</form>
+
+<p id="successMsg"></p>
     <script src="Ivory.js"></script>
 </body>
 
