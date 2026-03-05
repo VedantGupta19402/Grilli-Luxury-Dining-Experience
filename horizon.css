@@ -56,8 +56,9 @@ h1 {
     background-color: #D3D0CC;
     transition: all 0.3s ease;
 }
+
 .fir:hover {
-  transform: translateY(-2px);
+    transform: translateY(-2px);
 }
 
 .sec {
@@ -571,10 +572,10 @@ a:hover {
 }
 
 #contactForm {
-  background-color: #D8D6D2;
-  padding: 30px;
-  border-radius: 16px;
-  width: 400px;
+    background-color: #D8D6D2;
+    padding: 30px;
+    border-radius: 16px;
+    width: 400px;
 
 }
 
@@ -585,62 +586,83 @@ a:hover {
     color: #6f4e37;
     border: 1px solid #9E8C74;
 }
+
 .formcon {
-  position: fixed;        
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  display: none;        
-  justify-content: center;
-  align-items: center;
-  background: rgba(0,0,0,0.3);  
-  backdrop-filter: blur(4px);
-  z-index: 1000;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: none;
+    justify-content: center;
+    align-items: center;
+    background: rgba(0, 0, 0, 0.3);
+    backdrop-filter: blur(4px);
+    z-index: 1000;
 }
+
 #contactForm {
-  position: relative;   
+    position: relative;
 }
 
 .closeBtn {
-  position: absolute;
-  top: 15px;
-  right: 15px;
-  cursor: pointer;
-  color: #9E8C74;
-  transition: 0.3s ease;
-  background-color: rgba(158, 140, 116, 0.1);
-  border-radius: 50%;
-  padding: 4px;
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    cursor: pointer;
+    color: #9E8C74;
+    transition: 0.3s ease;
+    background-color: rgba(158, 140, 116, 0.1);
+    border-radius: 50%;
+    padding: 4px;
 }
 
 .closeBtn:hover {
-  transform: scale(1.2);
-  opacity: 0.8;
+    transform: scale(1.2);
+    opacity: 0.8;
 }
-.reserve{
-height: 100vh;
-width: 100vw;
+
+.reserve {
+    height: 100vh;
+    width: 100vw;
+    position: relative;
 }
-.tab{
+
+.reserve::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    background: rgba(0, 0, 0, 0.45);
+}
+
+.tab {
     height: 100%;
     width: 100%;
     background-size: cover;
 }
-.rt{
+
+.rt {
     position: absolute;
 }
-.ht{
+
+.ht {
     position: absolute;
     top: 220px;
+    /* color: #F2E6D8; */
     color: white;
     font-size: 73px;
     bottom: 70px;
 }
-.re{
+
+.re {
     height: 90%;
     width: 30%;
-    background-color: #6B6B6B;
+    background: linear-gradient(to bottom,
+          #4A3A32,
+            #3F3028);
     position: absolute;
     right: 60px;
     top: 50px;
@@ -648,36 +670,105 @@ width: 100vw;
     justify-content: center;
     /* gap: 40px; */
     flex-direction: column;
+    backdrop-filter: blur(8px);
 }
-.re1{
+
+.re1 {
     position: relative;
-    height: 20vh;
+    height: 15vh;
     width: 30vw;
     display: flex;
     flex-wrap: nowrap;
     justify-content: center;
 }
-.onee{
+
+.onee {
     position: relative;
 }
+
 .re11 {
     position: relative;
     font-size: 40px;
-    font-weight: 300;
-    letter-spacing: 2px;
+    font-weight: 400;
+    letter-spacing: 3px;
     margin-left: 25px;
     display: block;
+    color: #C2C0BB;
 }
-.re111{
-     font-size: 40px;
-    font-weight: 300;
-    letter-spacing: 2px;
+
+.re111 {
+    font-size: 40px;
+    font-weight: 400;
+    letter-spacing: 3px;
     margin-left: -41px;
     margin-right: -45px;
-}
-.re2{
-    height: 30vh;
-    width: 30vw;
-    background-color: pink;
+    color: #C2C0BB;
 
+}
+
+.re2 {
+    height: 15vh;
+    width: 30vw;
+}
+
+.re21 {
+    font-size: 26px;
+    font-weight: 200;
+    color: #A09B92;
+    margin: 10px;
+}
+
+.re3 {
+    width: 30vw;
+}
+.l1, .l3 {
+    margin-bottom: 30px;
+}
+
+.l2 {
+    display: flex;
+    gap: 30px;
+    margin-bottom: 30px;
+    width: 92%;
+}
+
+.l11,
+.l12,
+.l13,
+.l14 {
+    color: rgba(242, 230, 216, 0.7);
+    font-size: 14px;
+    margin-left: 15px;
+}
+
+.re3 input {
+    width: 90%;
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid rgba(242,230,216,0.4);
+    padding: 6px 0;
+    color: #F2E6D8;
+    outline: none;
+    transition: 0.3s ease;
+    margin-left: 15px;
+}
+.phone{
+    width: 530px;
+}
+.email{
+    width: 700px;
+}
+.re3 input:focus {
+    border-bottom: 1px solid #F2E6D8;
+}
+.book{
+    padding: 13px;
+    margin-left: 20px;
+    color: #D1CFCC;
+    background: linear-gradient(to bottom,
+          #4A3A32,
+            #3F3028);
+     border:1px solid #776e61;
+     transition: 0.3s ease;
+     cursor: pointer;
 }
