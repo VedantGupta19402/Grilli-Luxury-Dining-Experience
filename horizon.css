@@ -7,10 +7,12 @@
 body::-webkit-scrollbar {
     display: none;
 }
-
 body {
     background-color: #D3D0CC;
     color: #9E8C74;
+}
+html{
+    scroll-behavior: smooth;
 }
 
 a {
@@ -65,7 +67,10 @@ h1 {
     background-color: black;
     color: white;
     padding: 4px;
-
+    transition: all 0.3s ease;
+}
+.sec:hover{
+    transform: translateY(-2px);
 }
 
 a {
@@ -836,4 +841,8 @@ a:hover {
     .phone, .email {
         width: 100%;
     }
+}
+.signin{
+    height: 100vh;
+    width: 100vw;
 }

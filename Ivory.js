@@ -3,6 +3,8 @@ let item=document.querySelectorAll(".Item")
 let contact=document.querySelector(".fir")
 let form=document.querySelector(".formcon")
 let close=document.querySelector(".closeBtn")
+let reserve=document.querySelector(".sec")
+let book=document.querySelector(".book")
 item.forEach((e)=>{
 e.addEventListener("click",()=>{
   let card=e.closest(".am2")
@@ -23,4 +25,10 @@ contact.addEventListener("click",()=>{
 })
 close.addEventListener("click",()=>{
   form.style.display="none"
+})
+function goreserve(){
+  window.location.href="Reserve.html"
+}
+reserve.addEventListener("click",()=>{
+  goreserve()
 })
