@@ -858,3 +858,60 @@ a:hover {
     backdrop-filter: blur(8px);
     display: none;
 }
+.log1 {
+    margin-bottom: 35px;
+    text-align: center;
+    position: relative;
+}
+
+.log1::before {
+    content: '';
+    position: absolute;
+    bottom: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 50px;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, #B5956F, transparent);
+}
+
+.log1 h1 {
+    margin: 0 0 12px 0;
+    font-size: 32px;
+    color: #3D3A37;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    font-family: 'Georgia', serif;
+    text-transform: uppercase;
+    line-height: 1.2;
+}
+
+.log1 p {
+    font-size: 14px;
+    color: #8A7F77;
+    margin: 0;
+    line-height: 1.7;
+    letter-spacing: 0.3px;
+    font-weight: 300;
+    max-width: 320px;
+    margin: 0 auto;
+}
+.log2 {
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+.log2 h3 {
+    font-size: 11px;
+    color: #6B5F55;
+    margin: 22px 0 10px 0;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1.2px;
+    font-family: 'Arial', sans-serif;
+    display: block;
+}
+
+.log2 h3:first-child {
+    margin-top: 0;
+}
