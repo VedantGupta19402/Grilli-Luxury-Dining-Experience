@@ -33,18 +33,16 @@ h1 {
     height: 17vh;
     width: 16vw;
 }
-
 .nav1 {
     height: 17vh;
-    width: 70vw;
+    width: 63vw;
     display: flex;
     justify-content: space-around;
     align-items: center;
 }
-
 .nav3 {
     height: 17vh;
-    width: 16vw;
+    width: 17vw;
     display: flex;
     align-items: center;
     gap: 15px;
@@ -660,6 +658,7 @@ a:hover {
     color: white;
     font-size: 73px;
     bottom: 70px;
+    margin-left: 15px;
 }
 
 .re {
@@ -842,7 +841,20 @@ a:hover {
         width: 100%;
     }
 }
-.signin{
-    height: 100vh;
-    width: 100vw;
+.mlog {
+    background: linear-gradient(135deg, #EDE7DF 0%, #E8DFCF 50%, #EDE7DF 100%);
+    padding: 45px;
+    border-radius: 20px;
+    width: 380px;
+    margin: 50px auto;
+    box-shadow: 
+        0 20px 60px rgba(0, 0, 0, 0.12),
+        0 8px 24px rgba(107, 85, 70, 0.08),
+        inset 0 1px 0 rgba(255, 255, 255, 0.6);
+    font-family: 'Georgia', serif;
+    color: #4A4440;
+    position: relative;
+    border: 1px solid rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(8px);
+    display: none;
 }
