@@ -915,3 +915,104 @@ a:hover {
 .log2 h3:first-child {
     margin-top: 0;
 }
+.lg {
+    width: 100%;
+    padding: 14px 18px;
+    margin-bottom: 18px;
+    border: 2px solid #D9CEBD;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #FDFBF8 0%, #FAF7F2 100%);
+    font-size: 15px;
+    color: #5A5450;
+    outline: none;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    font-family: 'Georgia', serif;
+    letter-spacing: 0.3px;
+    box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.03);
+}
+
+.lg::placeholder {
+    color: #C1B5A5;
+    font-weight: 300;
+    opacity: 0.9;
+}
+
+/* Input Hover State */
+.lg:hover {
+    border-color: #C7AE88;
+    background: linear-gradient(135deg, #FFFAF7 0%, #FCF9F4 100%);
+    box-shadow: 
+        inset 0 2px 6px rgba(0, 0, 0, 0.03),
+        0 6px 16px rgba(181, 149, 111, 0.08);
+    transform: translateY(-2px);
+}
+
+/* Input Focus State - Premium Glow */
+.lg:focus {
+    border-color: #B5956F;
+    background: linear-gradient(135deg, #FFFCF9 0%, #FEF9F5 100%);
+    box-shadow: 
+        inset 0 2px 6px rgba(0, 0, 0, 0.03),
+        0 0 0 4px rgba(181, 149, 111, 0.15),
+        0 8px 20px rgba(181, 149, 111, 0.12);
+    transform: translateY(-3px);
+}
+
+/* Button Section */
+.log3 {
+    margin-top: 28px;
+    position: relative;
+}
+
+/* Premium Button */
+.log3 button {
+    width: 100%;
+    padding: 15px 20px;
+    background: linear-gradient(135deg, #B5956F 0%, #9E7F5C 100%);
+    color: #FFFCF8;
+    border: none;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+    font-family: 'Arial', sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 1.2px;
+    box-shadow: 
+        0 10px 28px rgba(181, 149, 111, 0.25),
+        0 4px 12px rgba(0, 0, 0, 0.08),
+        inset 0 1px 0 rgba(255, 255, 255, 0.3);
+    position: relative;
+    overflow: hidden;
+}
+
+/* Button Shine Effect */
+.log3 button::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(255, 255, 255, 0.25),
+        transparent
+    );
+    transition: left 0.6s ease;
+    z-index: 1;
+}
+
+.log3 button:hover::before {
+    left: 100%;
+}
+.log3 button:hover {
+    background: linear-gradient(135deg, #9E7F5C 0%, #8A6E4D 100%);
+    transform: translateY(-4px);
+    box-shadow: 
+        0 15px 40px rgba(181, 149, 111, 0.35),
+        0 6px 16px rgba(0, 0, 0, 0.12),
+        inset 0 1px 0 rgba(255, 255, 255, 0.3);
+}
