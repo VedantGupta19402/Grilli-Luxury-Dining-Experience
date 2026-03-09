@@ -3,13 +3,10 @@
     padding: 0;
     box-sizing: border-box;
 }
-
-body::-webkit-scrollbar {
-    display: none;
-}
 body {
     background-color: #D3D0CC;
     color: #9E8C74;
+    overflow-x: hidden;
 }
 html{
     scroll-behavior: smooth;
@@ -1015,4 +1012,41 @@ a:hover {
         0 15px 40px rgba(181, 149, 111, 0.35),
         0 6px 16px rgba(0, 0, 0, 0.12),
         inset 0 1px 0 rgba(255, 255, 255, 0.3);
+}
+.log3 button:active {
+    transform: translateY(-2px);
+    box-shadow: 
+        0 8px 20px rgba(181, 149, 111, 0.2),
+        0 2px 8px rgba(0, 0, 0, 0.08),
+        inset 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+.close-btn {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    background: rgba(181, 149, 111, 0.08);
+    border: 1.5px solid rgba(181, 149, 111, 0.15);
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    font-size: 24px;
+    color: #B5956F;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    z-index: 10;
+    font-weight: 300;
+}
+
+.close-btn:hover {
+    background: rgba(181, 149, 111, 0.15);
+    border-color: rgba(181, 149, 111, 0.3);
+    transform: rotate(90deg) scale(1.12);
+    color: #9E7F5C;
+    box-shadow: 0 4px 12px rgba(181, 149, 111, 0.15);
+}
+.close-btn:active {
+    transform: rotate(90deg) scale(0.96);
 }

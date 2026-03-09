@@ -1,3 +1,4 @@
+gsap.registerPlugin(ScrollTrigger);
 let cart=[]
 let item=document.querySelectorAll(".Item")
 let contact=document.querySelector(".fir")
