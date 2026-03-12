@@ -778,6 +778,11 @@ a:hover {
     border: 1px solid #776e61;
     transition: 0.3s ease;
     cursor: pointer;
+
+}
+.book:hover{
+transform:translateY(-3px);
+transition:0.3s;
 }
 @media (max-width: 1024px) {
     .ht {

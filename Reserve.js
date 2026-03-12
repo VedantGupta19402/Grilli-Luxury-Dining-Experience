@@ -1,3 +1,8 @@
+gsap.registerPlugin(ScrollTrigger);
+gsap.defaults({
+  ease: "power2.out",
+  duration: 0.7,
+});
 let book=document.querySelector(".book")
 function reserveTable() {
 Swal.fire({
@@ -16,3 +21,38 @@ Swal.fire({
 book.addEventListener("click",()=>{
   reserveTable()
 })
+gsap.timeline({
+  scrollTrigger:{
+    trigger:".reserve",
+    start:"top 80%"
+  }
+})
+
+.from(".tab",{
+  scale:1.1,
+  opacity:0,
+  duration:0.8
+})
+
+.from(".ht",{
+  y:40,
+  opacity:0,
+  duration:0.6
+},"-=0.4")
+
+.from(".re",{
+  y:60,
+  opacity:0,
+  duration:0.6
+},"-=0.3")
+
+.from(".re3 > div",{
+  y:30,
+  opacity:0,
+  stagger:0.15,
+  duration:0.4
+})
+.fromTo(".book",
+  {opacity:0,y:20},
+  {opacity:1,y:0,duration:0.4}
+)
