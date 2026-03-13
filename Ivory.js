@@ -3,6 +3,18 @@ gsap.defaults({
   ease: "power2.out",
   duration: 0.7,
 });
+const lenis = new Lenis({
+  smooth: true
+})
+
+function raf(time) {
+  lenis.raf(time)
+  requestAnimationFrame(raf)
+}
+
+requestAnimationFrame(raf)
+
+lenis.on("scroll", ScrollTrigger.update)
 let cart=[]
 let item=document.querySelectorAll(".Item")
 let contact=document.querySelector(".fir")
@@ -36,6 +48,16 @@ function goreserve(){
 }
 reserve.addEventListener("click",()=>{
   goreserve()
+})
+gsap.to(".image",{
+  y: -120,
+  ease: "none",
+  scrollTrigger:{
+    trigger:"#home",
+    start:"top top",
+    end:"bottom top",
+    scrub:1
+  }
 })
 gsap.utils.toArray(".americano").forEach((card)=>{
   gsap.from(card,{
@@ -78,5 +100,20 @@ gsap.from(".footer-column",{
   scrollTrigger:{
     trigger:".section5",
     start:"top 85%"
+  }
+})
+ScrollTrigger.refresh()
+
+
+
+
+
+gsap.to(".divider span",{
+  width:"60%",
+  duration:1,
+  ease:"power2.out",
+  scrollTrigger:{
+    trigger:".divider",
+    start:"top 80%"
   }
 })
