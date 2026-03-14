@@ -1078,7 +1078,42 @@ transition:0.3s;
         font-size: 14px;
         margin-bottom: 15px;
         border-radius: 8px;
-    }}
+    }
+      .log3 button {
+        padding: 12px 14px;
+        font-size: 12px;
+    }
+} 
+.mlog-overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0);
+    z-index: 1000;
+    opacity: 0;
+    transition: all 0.3s ease;
+    backdrop-filter: blur(0px);
+}
+ 
+.mlog-overlay.active {
+    display: flex;
+    opacity: 1;
+    align-items: center;
+    justify-content: center;
+    background: rgba(20, 20, 20, 0.35);
+    backdrop-filter: blur(6px);
+}
+@media (prefers-reduced-motion: reduce) {
+    .mlog,
+    .lg,
+    .log3 button,
+    .close-btn {
+        transition: none;
+    }
+}
 .divider{
   width:100%;
   display:flex;
