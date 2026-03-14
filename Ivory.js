@@ -1,3 +1,12 @@
+let sign=document.querySelector(".sign")
+let log=document.querySelector(".mlog-overlay")
+let cart=[]
+let item=document.querySelectorAll(".Item")
+let contact=document.querySelector(".fir")
+let form=document.querySelector(".formcon")
+let close=document.querySelector(".closeBtn")
+let reserve=document.querySelector(".sec")
+let book=document.querySelector(".book")
 gsap.registerPlugin(ScrollTrigger);
 gsap.defaults({
   ease: "power2.out",
@@ -15,13 +24,6 @@ function raf(time) {
 requestAnimationFrame(raf)
 
 lenis.on("scroll", ScrollTrigger.update)
-let cart=[]
-let item=document.querySelectorAll(".Item")
-let contact=document.querySelector(".fir")
-let form=document.querySelector(".formcon")
-let close=document.querySelector(".closeBtn")
-let reserve=document.querySelector(".sec")
-let book=document.querySelector(".book")
 item.forEach((e)=>{
 e.addEventListener("click",()=>{
   let card=e.closest(".am2")
@@ -49,6 +51,16 @@ function goreserve(){
 reserve.addEventListener("click",()=>{
   goreserve()
 })
+sign.addEventListener("click",()=>{
+  openLogin()
+})
+function openLogin(){
+log.classList.add("active");
+}
+
+function closeLogin(){
+log.classList.remove("active");
+}
 gsap.to(".image",{
   y: -120,
   ease: "none",

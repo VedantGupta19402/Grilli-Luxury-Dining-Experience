@@ -843,6 +843,27 @@ transition:0.3s;
         width: 100%;
     }
 }
+.mlog-overlay{
+position: fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+display:flex;
+align-items:center;
+justify-content:center;
+background:rgba(0,0,0,0.35);
+backdrop-filter:blur(8px);
+z-index:1000;
+opacity:0;
+pointer-events:none;
+transition:0.3s;
+}
+
+.mlog-overlay.active{
+opacity:1;
+pointer-events:auto;
+}
 .mlog {
     background: linear-gradient(135deg, #EDE7DF 0%, #E8DFCF 50%, #EDE7DF 100%);
     padding: 45px;
@@ -858,7 +879,6 @@ transition:0.3s;
     position: relative;
     border: 1px solid rgba(255, 255, 255, 0.8);
     backdrop-filter: blur(8px);
-    display: none;
 }
 .log1 {
     margin-bottom: 35px;
